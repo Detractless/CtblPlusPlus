@@ -18,8 +18,8 @@ Thanks for considering contributing. Developers, vibe coders, and people with id
 
 CTBL++ is MIT-licensed and split across two repos:
 
-- **Public repo** — everything except the sensitive enforcement internals.
-- **Private repo** — watchdogs, vault sealing, and HMAC signing. Authorized contributors get access to this separately.
+- **Public repo**: everything except the sensitive enforcement internals.
+- **Private repo**: watchdogs, vault sealing, and HMAC signing. Authorized contributors get access to this separately.
 
 Public clones build and run without the private repo for most work. Changes touching watchdogs, the vault, or HMAC signing require private repo access before you can build or test locally.
 

@@ -1,10 +1,10 @@
 # CTBL++ (archived)
 
-## Archived — no longer maintained
+## Archived: no longer maintained
 
 CTBL++ was an experimental project I started in June 2026 while I was learning to code. It was always a guest in someone else's system: a patched Cold Turkey UI plus background services, dependent on the host app not changing, with less control and more edge cases than building the app myself.
 
-I'm now mainly on macOS, I don't have a Windows machine for this, and I'm not going to buy one just to keep it alive. My time is going to [Leko](https://github.com/Detractless/leko-enforcer) — macOS-first, voice-first, with much less UI and less tinkering, so more of these ideas can actually fit.
+I'm now mainly on macOS, I don't have a Windows machine for this, and I'm not going to buy one just to keep it alive. My time is going to [Leko](https://github.com/Detractless/leko-enforcer). It is macOS-first and voice-first, with much less UI and less tinkering, so more of these ideas can actually fit.
 
 The code and the recovery builds stay public for anyone who still needs them. Nothing here is supported or maintained, and please don't open new issues.
 
@@ -12,7 +12,7 @@ The code and the recovery builds stay public for anyone who still needs them. No
 > CTBL++ **requires the paid version of Cold Turkey Blocker.** It is not a crack, bypass, or a way to get paid features for free; it runs *alongside* Cold Turkey and extends it. CTBL++ is an independent community project and is **not affiliated with or endorsed by** the Cold Turkey developer.
 
 > [!WARNING]
-> CTBL++ was beta software for hardcore enforcement. It is designed to be harder to bypass than standard Cold Turkey, so recovery and uninstall tradeoffs are serious. Known reports about uninstall / recovery issues include [issue #10](https://github.com/Detractless/CtblPlusPlus/issues/10) and [issue #11](https://github.com/Detractless/CtblPlusPlus/issues/11). These will not be fixed — the project is archived. Please review the known issues before installing.
+> CTBL++ was beta software for hardcore enforcement. It is designed to be harder to bypass than standard Cold Turkey, so recovery and uninstall tradeoffs are serious. Known reports about uninstall / recovery issues include [issue #10](https://github.com/Detractless/CtblPlusPlus/issues/10) and [issue #11](https://github.com/Detractless/CtblPlusPlus/issues/11). These will not be fixed; the project is archived. Please review the known issues before installing.
 
 ---
 
@@ -25,7 +25,7 @@ Cold Turkey is one of the best blocking tools out there, but there are features 
 <table>
 <tr>
   <td width="190"><b>Queued Delay lock (shipped)</b><br><sub><code>available now</code></sub></td>
-  <td>Cold Turkey normally requires a block to be <i>off</i> before you can change it — its most vulnerable moment and the easiest point to relapse. The Queued Delay lock type removes that moment entirely: instead of unlocking to make a change, you <b>queue</b> the change and it executes after a delay you chose <i>in advance</i>. There's nothing to re-lock and no instant access for an impulse to act on.</td>
+  <td>Cold Turkey normally requires a block to be <i>off</i> before you can change it, its most vulnerable moment and the easiest point to relapse. The Queued Delay lock type removes that moment entirely: instead of unlocking to make a change, you <b>queue</b> the change and it executes after a delay you chose <i>in advance</i>. There's nothing to re-lock and no instant access for an impulse to act on.</td>
 </tr>
 <tr>
   <td><b>Tamper resistance (shipped)</b><br><sub><code>available now</code></sub></td>
@@ -113,7 +113,7 @@ The patched UI talks to the Engine over HTTP against `http://127.0.0.1:58123/api
 
 ## Project status & roadmap
 
-Historical status — the project ended here in November 2026. At the time it was moving **away from a standalone desktop UI toward patching Cold Turkey's interface directly.** Final state:
+Historical status: the project ended here in November 2026. At the time it was moving **away from a standalone desktop UI toward patching Cold Turkey's interface directly.** Final state:
 
 - [x] Queued Delay lock type
 - [x] Engine + dual-watchdog enforcement
