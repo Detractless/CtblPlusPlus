@@ -1,20 +1,18 @@
-<p align="center"> <img src="assets/banner.svg" alt="CTBL++ — Cold Turkey Blocker, extended" width="100%"> </p> <p align="center"> <b>A community-built add-on for <a href="https://getcoldturkey.com/">Cold Turkey Blocker</a> that adds features the official app doesn't have.</b> </p> <p align="center">
-  <img src="https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform: Windows">
-  <img src="https://img.shields.io/badge/.NET-10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 10">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/status-beta-8B5CF6?style=for-the-badge" alt="Status: beta">
-  <img src="https://img.shields.io/badge/requires-Cold%20Turkey%20Pro-DC2626?style=for-the-badge" alt="Requires Cold Turkey Pro">
-  <img src="https://img.shields.io/badge/license-MIT-22C55E?style=for-the-badge" alt="License: MIT">
-  <img src="https://img.shields.io/badge/stars-9-eac54f?style=for-the-badge&logo=github&logoColor=white" alt="Stars">
-</p>
+# CTBL++ (archived)
+
+## Archived — no longer maintained
+
+CTBL++ was an experimental project I started in June 2026 while I was learning to code. It was always a guest in someone else's system: a patched Cold Turkey UI plus background services, dependent on the host app not changing, with less control and more edge cases than building the app myself.
+
+I'm now mainly on macOS, I don't have a Windows machine for this, and I'm not going to buy one just to keep it alive. My time is going to [Leko](https://github.com/Detractless/leko-enforcer) — macOS-first, voice-first, with much less UI and less tinkering, so more of these ideas can actually fit.
+
+The code and the recovery builds stay public for anyone who still needs them. Nothing here is supported or maintained, and please don't open new issues.
 
 > [!IMPORTANT]
 > CTBL++ **requires the paid version of Cold Turkey Blocker.** It is not a crack, bypass, or a way to get paid features for free; it runs *alongside* Cold Turkey and extends it. CTBL++ is an independent community project and is **not affiliated with or endorsed by** the Cold Turkey developer.
 
 > [!WARNING]
-> CTBL++ is active beta software for hardcore enforcement. It is designed to be harder to bypass than standard Cold Turkey, so recovery and uninstall tradeoffs are serious. There are currently open reports about uninstall / recovery issues, including [issue #10](https://github.com/Detractless/CtblPlusPlus/issues/10) and [issue #11](https://github.com/Detractless/CtblPlusPlus/issues/11). I am actively working on these fixes, but they will take some time. Please review the known issues before installing.
+> CTBL++ was beta software for hardcore enforcement. It is designed to be harder to bypass than standard Cold Turkey, so recovery and uninstall tradeoffs are serious. Known reports about uninstall / recovery issues include [issue #10](https://github.com/Detractless/CtblPlusPlus/issues/10) and [issue #11](https://github.com/Detractless/CtblPlusPlus/issues/11). These will not be fixed — the project is archived. Please review the known issues before installing.
 
 ---
 
@@ -45,7 +43,7 @@ For the full list of planned and shipped improvements, see [`FEATURES.md`](FEATU
 
 ## Getting started
 
-> **Status:** CTBL++ is in active beta. Grab the prebuilt single-file installer from the [Releases](https://github.com/Detractless/CtblPlusPlus/releases) page, or build from source as described below.
+> **Status:** CTBL++ is archived and unsupported. The prebuilt single-file installer is still on the [Releases](https://github.com/Detractless/CtblPlusPlus/releases) page, or you can build from source as described below.
 
 ### Prerequisites
 
@@ -115,7 +113,7 @@ The patched UI talks to the Engine over HTTP against `http://127.0.0.1:58123/api
 
 ## Project status & roadmap
 
-The core architecture is in place. The project is currently transitioning **away from a standalone desktop UI toward patching Cold Turkey's interface directly.** Current focus:
+Historical status — the project ended here in November 2026. At the time it was moving **away from a standalone desktop UI toward patching Cold Turkey's interface directly.** Final state:
 
 - [x] Queued Delay lock type
 - [x] Engine + dual-watchdog enforcement
@@ -128,13 +126,9 @@ The core architecture is in place. The project is currently transitioning **away
 
 ---
 
-## Get involved
+## Not accepting contributions
 
-CTBL++ is in active development and **looking for collaborators**: coders, vibe coders, and people with ideas are all welcome. Even if you can't write code, **feature requests and feedback are genuinely useful.**
-
-- [Open an issue](https://github.com/Detractless/CtblPlusPlus/issues): bugs, ideas, feature requests
-- [Start a discussion](https://github.com/Detractless/CtblPlusPlus/discussions): questions and design talk
-- Fork, build (see [Getting started](#getting-started)), and open a pull request
+CTBL++ is archived: no new issues, discussions, or pull requests. Work on the successor continues at [leko-enforcer](https://github.com/Detractless/leko-enforcer).
 
 ---
 
